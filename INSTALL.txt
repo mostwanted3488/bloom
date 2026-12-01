@@ -17,6 +17,11 @@ MAC (FL Studio, Logic, Ableton, ...)
   3. Rescan plugins in your DAW.
   BLOOM.app is a standalone version.
 
+  GARAGEBAND: BLOOM 1.1.2+ is flagged sandbox-safe (required by GarageBand).
+  If it still does not show under AU Instruments after updating, clear the AU cache:
+       rm -rf ~/Library/Caches/AudioUnitCache
+  then restart the Mac and open GarageBand again.
+
 FRANCAIS
   Windows : copier BLOOM.vst3 dans C:\Program Files\Common Files\VST3\ puis rescanner les plugins dans FL Studio.
   Mac : copier BLOOM.vst3 dans ~/Library/Audio/Plug-Ins/VST3/ (et BLOOM.component dans .../Components/),

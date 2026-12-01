@@ -8,7 +8,7 @@ if(MSVC)
     set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")   # pas besoin du redistribuable VC++
 endif()
 
-project(BLOOM VERSION 1.1.0)
+project(BLOOM VERSION 1.1.2)
 
 include(FetchContent)
 FetchContent_Declare(JUCE
@@ -39,7 +39,8 @@ juce_add_plugin(BLOOM
     NEEDS_WEB_BROWSER TRUE
     NEEDS_WEBVIEW2 TRUE
     VST3_CATEGORIES Instrument Synth
-    AU_MAIN_TYPE kAudioUnitType_MusicDevice)
+    AU_MAIN_TYPE kAudioUnitType_MusicDevice
+    AU_SANDBOX_SAFE TRUE)
 
 juce_add_binary_data(BloomData SOURCES Resources/index.html)
 
